@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+__pycache__/
+venv/
+env/
+.env
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Secrets & Keys
+*.pem
+*.key
+secrets.json
+.private/
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Uploaded/Media/Storage files
+uploads/
+media/
+backend/app/storage/encrypted/*
+backend/app/storage/decrypted/*
+backend/app/storage/signatures/*
+demo_files/secret_contract.txt
+
+# Keep the storage directories but ignore contents
+!backend/app/storage/encrypted/.gitkeep
+!backend/app/storage/decrypted/.gitkeep
+!backend/app/storage/signatures/.gitkeep
+
+# Logs
+*.log
+logs/
